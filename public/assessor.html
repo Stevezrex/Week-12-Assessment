@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en-NG">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="robots" content="noindex">
+<title>Week 12 assessor</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="shell" data-phase="assessor">
+  <div class="edge edge-l" aria-hidden="true"></div>
+  <div class="edge edge-r" aria-hidden="true"></div>
+  <header class="band">
+    <div class="band-in"><strong>Week 12 assessor</strong><span class="band-fill" aria-hidden="true"></span></div>
+    <div class="rule"></div>
+  </header>
+  <div class="body">
+    <main class="work" id="main" tabindex="-1">
+      <div class="narrow">
+        <form class="card top" id="signin" novalidate>
+          <h1>Sign in</h1>
+          <div class="field note"><label for="passcode">Passcode</label><input type="password" id="passcode" autocomplete="current-password" maxlength="200" required></div>
+          <button type="submit" class="btn btn-primary" id="btn-signin">Sign in</button>
+          <p class="err" id="signin-msg" role="alert"></p>
+        </form>
+        <section class="card" id="export">
+          <h2>Export all</h2>
+          <p class="hint">One CSV file. One row for each submitted attempt.</p>
+          <div class="field note"><label class="row"><input type="checkbox" id="drafts"> Include open drafts</label></div>
+          <button type="button" class="btn btn-primary" id="btn-export">Export all</button>
+          <p class="err" id="export-msg" role="alert"></p>
+        </section>
+      </div>
+    </main>
+  </div>
+</div>
+<script src="/assessor.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en-NG">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Bright Harvest Foods</title>
+<link rel="icon" href="data:,">
+<link rel="preload" href="/fonts/plex-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<div class="shell" id="shell" data-phase="login">
+  <div class="edge edge-l" aria-hidden="true"></div>
+  <div class="edge edge-r" aria-hidden="true"></div>
+
+  <header class="band" id="band">
+    <div class="band-in">
+      <svg class="logo on-dark" viewBox="0 0 190 40" role="img" aria-label="Bright Harvest Foods"><use href="#logo-bhf"/></svg>
+      <nav class="tabs" id="tabs" aria-label="Sections" hidden></nav>
+      <span class="band-fill" aria-hidden="true"></span>
+      <span class="status badge-slot" id="status" data-state="saved" role="status" aria-live="polite" hidden>Saved</span>
+      <span class="badge badge-me" id="badge" hidden></span>
+      <button type="button" class="btn btn-ghost" id="btn-logout" hidden>Log out</button>
+      <button type="button" class="btn btn-ghost reset-top" id="btn-reset-top" hidden>Reset</button>
+    </div>
+    <div class="rule"></div>
+  </header>
+
+  <div id="banner" class="banner" role="alert" hidden></div>
+
+  <div class="reqbar" id="reqbar" hidden>
+    <button type="button" id="btn-reqbar" aria-haspopup="dialog">
+      <svg class="ico" aria-hidden="true"><use href="#i-envelope"/></svg>
+      <span class="clip" id="reqbar-text"></span>
+    </button>
+  </div>
+
+  <div class="body" id="body">
+    <aside class="card reqpanel" id="reqpanel" aria-label="Request from Mrs Eze" hidden></aside>
+    <main class="work" id="main" tabindex="-1">
+      <section id="screen-login" data-screen="login"></section>
+      <section id="screen-request" data-screen="request" hidden></section>
+      <section id="screen-shift" data-screen="shift" hidden>
+        <div id="view-sources" data-view="sources" hidden></div>
+        <div id="view-log" data-view="log" hidden></div>
+        <div id="view-compare" data-view="compare" hidden></div>
+        <div id="view-summary" data-view="summary" hidden></div>
+      </section>
+      <section id="screen-end" data-screen="end" hidden></section>
+    </main>
+  </div>
+
+  <nav class="dock" id="dock" aria-label="Sections" hidden></nav>
+</div>
+
+<dialog id="dlg-request" aria-labelledby="dlg-request-title">
+  <div class="bar"><strong id="dlg-request-title">Request</strong><button type="button" class="xbtn" id="btn-req-close" aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></button></div>
+  <div class="in reqtext" id="dlg-request-body"></div>
+</dialog>
+<dialog id="dlg-logout" aria-labelledby="dlg-logout-title"><div class="in" id="dlg-logout-body"></div></dialog>
+<dialog id="dlg-reset" aria-labelledby="dlg-reset-title"><div class="in" id="dlg-reset-body"></div></dialog>
+
+<!-- Netlify Forms definition. The submit function posts these four fields. Never shown. -->
+<form name="week12" method="POST" data-netlify="true" hidden>
+  <input type="text" name="name">
+  <input type="email" name="email">
+  <input type="text" name="attempt">
+  <input type="text" name="submitted_at">
+</form>
+
+<script type="module" src="/app.js"></script>
+</body>
+</html>

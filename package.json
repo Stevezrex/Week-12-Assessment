@@ -1,0 +1,8 @@
+{
+  "name": "week12-simulation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.12" },
+  "dependencies": { "@netlify/blobs": "11.1.8" }
+}
